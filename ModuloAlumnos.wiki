@@ -1,0 +1,32 @@
+#summary Gestión de información de alumnos
+== Objetivo ==
+
+Que el alumno pueda consultar su carga horaria por materias, notas de exámenes cuatrimestrales y finales, inasistencias. A su ves que el alumno se pueda inscribir a exámenes finales y a otras carreras.
+
+== Alcance ==
+
+El modulo permitirá que el alumno pueda gestionar todo tipo de información sobre la carrera que cursa.
+
+== Características ==
+
+ * Consulta de carga horaria por materias
+ * Consulta de exámenes cuatrimestrales y finales
+ * Consulta de inasistencias
+ * Inscripción a exámenes finales y a otras carreras
+
+==requerimiento==
+ # Desarrollar maqueta alta de notas (issue 88)
+ # desarrollar maqueta alta de alumnos (issue 86)
+ # desarrollar maqueta inscripción a carreras 
+ # desarrollar maqueta inscripcion a finales
+ # desarrollar maqueta inscripcion a materias (issue 91)
+ # enlazar vista alta alumnos con la base de datos (issue 95)
+
+
+== Integrantes ==
+
+FrancoMore
+YaniAlarcon
+SofiaRamirez
+LucasGonzalez
+RetamalSergio

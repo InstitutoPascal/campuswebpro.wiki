@@ -1,0 +1,16 @@
+= Modelo Relacional =
+
+== Tabla Alumnos ==
+
+La tabla "alumnos" tendrá información personal y académica de cada unos de los alumnos pertenecientes al Instituto pascal.
+
+La tabla alumnos tendrá los siguientes atributos:
+
+alumnos( alumnoid, dni, nombre, folmat, legajo, sexo, fecha_nac, lugar_nac, estado_civ, nacionalidad, direccion, localidad, cp, telefono, mail, ingreso, egreso, detalle)
+
+En donde alumnoid sera la clave única primaria de la tabla alumnos, folmat sera la matricula del alumno, legajo sera la documentación académica del alumno, ingreso la fecha de ingreso del alumno a la institución, egreso la fecha de finalizacion de carrera del alumno, detalle de como finalizo el año o su motivo determinado, los demás atributos serán datos personales del alumno.
+  
+Ej.
+
+|| AlumnoID || Dni || Nombre || ... ||
+|| 1 || 34567234 || Juan Perez || ... || 

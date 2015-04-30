@@ -1,0 +1,27 @@
+#summary One-sentence summary of this page.
+
+= Requerimientos=
+
+= Tickets del modulo institución =
+
+=Horario materias=
+
+  # diagramar maqueta horarios (issue 34)
+  # leer los datos de la base de datos (issue 35)
+  # consulta de materias (issue 36)
+  # consulta de horarios de cada materia (issue 37)
+  # impresión de horarios (issue 38)
+
+=fecha de exámenes finales=
+
+  # diagramar maqueta de fecha finales (issue 39)
+  # consulta en base de datos (issue 40)
+  # verificar las fechas, horarios, materia (issue 41)
+  # listar docentes en mesa de cada  final (issue 42)
+  # impresión de fechas (issue 43)
+=comunicados institucionales=
+  
+  # diagramar maqueta comunicados (issue 44)
+  # consulta en base de datos (issue 45)
+  # verificar fechas de emisión comunicados (issue 46)
+  # actualizar la base de datos (issue 47)

@@ -1,0 +1,2 @@
+=DER "Modulo Alumnos"=
+En este diagrama de entidad-relacion veremos reflejado la relacion entre las distintas entidades que se encuentran dentro del Modulo Alumnos.

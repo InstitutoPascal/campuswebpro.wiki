@@ -1,0 +1,22 @@
+#Certificados, Constancias, Titulos, Incripciones.
+
+= TRAMITES =
+
+==Objetivos==
+
+ * Alta Tramites.
+ * Baja Tramites.
+ * Modificacion Tramites.
+
+==Alcance==
+ 
+ * Manejo dentro de la institucion.
+
+==Caracteristicas==
+
+ * Gestionar y administrar los tramites de los alumnos, Docentes y directivos.
+
+==Integrantes==
+
+ * Mauro Schiavone.
+ * Matias Portales.

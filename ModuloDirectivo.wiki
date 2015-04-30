@@ -1,0 +1,12 @@
+#summary One-sentence summary of this page.
+=Directivos =
+
+==ObjetiVO==
+realizar los administradores de las paginas incriptos en en el sitemas y realizando el abm de tramites alumnos profesores y fechas de examen 
+==caracteristicas ==
+administrar las tareas de la institucion entradas salidas y eliminacion  de tareas realizadas 
+
+==integrantes==
+
+* Elias Sosa 
+* Nahuel Cosentino

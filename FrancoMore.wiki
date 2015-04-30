@@ -1,0 +1,13 @@
+#summary Pagina del personal del alumno
+= Introduction =
+
+*bold*soy estudiante de sistemas tengo 21 años me gusta programar utilizando lenguajes libres
+
+
+== Details ==
+
+Add your content here.  Format your content with:
+  * ciudad: Catan
+  * direccion: Azul 6818
+  * rol:programador
+  *[https://www.facebook.com/photo.php?fbid=2290557481281&set=a.1178118711007.21558.1769327432&type=1&theater]

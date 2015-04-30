@@ -1,0 +1,36 @@
+#summary Gestión integral de alumnos, docentes y directivos via on line.
+
+http://wiki.pascal-sistemas.googlecode.com/hg/logo_istbp.png
+
+= Objetivos:=
+
+ * Desarrollar un sistema que permita el acceso vía web para alumnos, docentes , directivos y aspirantes del instituto Blase Pascal.
+
+= Alcances:=
+
+ * Toda persona ajena o integrante del instituto pueda acceder e informarse sobre las carreras y contenidos dictadas en dicho instituto.
+
+= Características:=
+
+ * Gestiones administrativas: inscripciones, certificados, constancias,títulos de estudios.
+ * Gestión académica: alumnos,profesores,directivos y aspirantes.
+ * Gestión pedagógica:contenidos,plan de estudios,proyectos.
+
+= Integrantes: =
+
+Estudiantes de 3° de la carrera *Analista de Sistemas*
+
+ * DiegoOlmos
+ * FrancoMore
+ * EzequielVillalba
+ * Agustinirusta
+
+= Módulos:=
+
+ * ModuloDirectivos
+ * ModuloDocentes
+ * ModuloAlumnos
+ * ModuloAspirantes
+ * ModuloInstitucion
+
+  

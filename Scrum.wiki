@@ -1,0 +1,18 @@
+#summary One-sentence summary of this page.
+
+= Introduction =
+
+Scrum es una metodología de trabajo empleada para gestionar proyectos. Se utiliza con proyectos de gran envergadura y otros de no tanta, consiste en dividir las tareas (sprint) cada una de estas no puede tener un tiempo de finalizacion superior a 10 días, si ocurre esto se procede a subdividir la misma para rencillas su ralización. 
+
+==Funcionalidades o Sprint==
+
+Cada funcionalidad que conforma el proyecto es asignada a grupos de trabajo para evitar el retraso de las mismas. A la vez cada grupo de trabajo cumple con distintas funcionalidades que tienen un tiempo estipulado para minimizar el gasto de recursos. Suelen emplearse reuniones de equipo muy breves para exponer los problemas o dificultades que atraviesan con la tarea asignada. También suelen realizarse reuniones mas extensas que las anteriores donde se exponen nuevas notificaciones o temas a tratar por medio de un pizarron o utilizando algún otro recurso como google code, estos mismos contendrán un cambio en un requerimiento, alguna otra medida asignada al proyecto, etc. 
+
+Haciéndolo de la forma anterior se hace mas explicativo y accesible para los desarrolladores ya que con el pizarron todos pueden tener acceso a el y con el google code al trabajar con ticket es posible observar un seguimiento del mismo ya que cada ticket contiene la fecha, hora y la modificación o arreglo realizado, también pueden emplearse juegos de azar que facilitan el entendimiento de las mismas y descontracturan la formalidad requerida. De esta manera es posible llevar un seguimiento puntualizado del proyecto y de las funcionalidades que componen el mismo.
+
+
+===Herramientas a Utilizar===
+
+ *  aplicando para dividir las tareas.
+ * PSP para evitar la reiteración de errores en la codificación o las faces del proyecto.
+ * Mercurial para aligerar los tiempos con las lineas de comando.

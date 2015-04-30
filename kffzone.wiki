@@ -1,0 +1,16 @@
+#summary One-sentence summary of this page.
+
+= Introduction =
+Este proyecto se encarga de crear un software para crear reproductores de musica este proyecto se llama kffzone.
+Utilize scrum porque es agil y flexible;srum es un marco de trabajo para la gestion de desarrollo de software.Esta metodologia es aplicable y facil con un buen grupo de trabajo con maso menos 3 a 9 profecionales que se encarguen de una parte de un proyecto y otros que esten en otros estaria bien.
+Teniendo blacklog que significa un relevamiente extensivo de todo es mas facil empezar un proyecto.Todas las semanas un mastersrum se encargara de adquirirles tranquilidad a los trabajadores y ayudarlos en lo mas que pueda y darles una mano en lo que neseciten
+Los grupos tendran un sprint cada semana, eso significa que tendran un tiempo para terminar la tarea designada.
+Add your content here.
+
+
+= Details =
+
+Add your content here.  Format your content with:
+  * Text in *bold* or _italic_
+  * Headings, paragraphs, and lists
+  * Automatic links to other wiki pages

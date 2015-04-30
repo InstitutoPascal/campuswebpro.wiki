@@ -1,0 +1,26 @@
+#summary libros y apuntes
+#labels Featured
+
+= Bibliografía =
+
+Add your content here.
+
+== Bibliografía Obligatoria ==
+
+ * Ian Sommeville. Ingeniería del Software. 7° Edición. Pearson - Addison Wesley. Madrid - España. 2005. ISBN: 84-7829-074-5
+ * [http://cv.uoc.es/cdocent/APK5H8_0MRUMW3K7YJKJ.pdf Ingeniería del software en entornos del software libre]. Segunda edición: febrero 2007, Barcelona - España. Fundació per a la Universitat Oberta de Catalunya. Autores: Jordi Mas, David Aycart Pérez, Marc Gibert Ginestà, Martín Hernández Matías. ]
+ * [http://www.proyectalis.com/wp-content/uploads/2008/02/scrum-y-xp-desde-las-trincheras.pdf SCRUM Y XP DESDE LAS TRINCHERAS]. Henrik Kniberg. Traducción al castellano: Ángel Medinilla. ISBN: 978-1-4303-2264-1
+ * [http://www.navegapolis.net/files/Flexibilidad_con_Scrum.pdf Flexibilidad con Scrum]. Principios de diseño e implantación con Scrum. Apuntes, conceptos y principios para diseñar, implantar y gestionar proyectos ágiles y equipos multidisciplinares. Juan Palacio. Noviembre 2007
+ * [http://www.web2py.com/book/default/index?_language=es The Official web2py Book]. Autor: Massimo Di Pierro. 4taEdiciónn 2013.
+
+== Referencias documentales ==
+
+ * [http://cv.uoc.es/cdocent/NCF24UBLAGGISIWI3UC9.pdf Desarrollo de aplicaciones web ]. Primera edición: marzo de 2004. Barcelona, España. Fundació per a la Universitat Oberta de Catalunya. Autores: Carles Mateu
+ * El Mitico Hombre Mes. Ensayos sobre ingeniería de Software. Fred Brooks. Edición 20ª Aniversario. Addison Wesley, 1995. ISBN 0-201-83595-9 [http://barrapunto.com/~pacoescriba/journal/29784 No hay bala de plata: lo escencial y accidental en la ingeniería del Software]
+ * Aprenda a pensar como un programador con Python. Allen Downey - Je®rey Elkner - Chris Meyers. 2002, Wellesley, Massachusetts.
+ * Python para todos. González Duque, Raúl. 2002, Wellesley, Massachusetts.
+ * Guido van Rossum.  Guía de aprendizaje de Python. 11 de septiembre de 2005. Python Software Foundation
+ * Ingeniería del Software. Autor: Pfleeger Lawrence. Editorial Pearson. Traducción de: Elvira Quiroga
+ * Fundamentos de Sistemas de Bases de Datos. Autor: Elmasri Navathe. Editorial Addison Wesley.
+ * Análisis Estructurado Moderno. Autor: Edward Yourdon. Editorial: Prentice – Hall.
+ * El Lenguaje Unificado de Modelado. Autores: Grady Booch, James Rambaugh, Ivar Jacobson. ISBN 8478290370

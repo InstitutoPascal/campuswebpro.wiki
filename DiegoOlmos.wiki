@@ -1,0 +1,13 @@
+#summary One-sentence summary of this page.
+
+= Pagina de prueba =
+ Estudiante de *Pascal*
+
+
+= Ficha=
+
+Add your content here.  Format your content with:
+  * Domicilio: Arrayan 95
+  * Ciudad: Cañuelas 
+  * rol: administrador
+  * mail: tecnodiego23@gmail.com

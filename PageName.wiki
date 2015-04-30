@@ -1,0 +1,13 @@
+#summary One-sentence summary of this page.
+
+= Introduction =
+
+el sistema a desarrollar estara basado en el sistema de stock de una casa de repuestos
+
+
+= Detalle=
+
+es sistema permitira el control de stock como tambien las altas y las bajas de los articulos
+
+
+

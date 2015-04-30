@@ -1,0 +1,18 @@
+#summary One-sentence summary of this page.
+
+= Introduction =
+
+Es un proyecto para la administración de campeonatos de fútbol amateur. Este utiliza la metodología Scrum. La misma es un proceso iterativo e incremental de desarrollo de software ágil.
+Scrum se enfoca en la gestión de proyectos en los que es difícil planificar el futuro.
+Se encarga de gestionar un proyecto en dividiendo el mismo sprint, que desarrollaran cada grupo. Cada uno de estos grupos, se encargara de desarrollar la funcionalidad que le corresponda.
+
+
+Add your content here.
+
+
+= Details =
+
+Add your content here.  Format your content with:
+  * Text in *bold* or _italic_
+  * Headings, paragraphs, and lists
+  * Automatic links to other wiki pages

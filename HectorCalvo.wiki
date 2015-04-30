@@ -1,0 +1,21 @@
+#summary Analista de Sistemas y Creativo
+#labels desarrollo,web2py
+
+= Introduccion =
+
+Debería haber nacido rico. Esto de tener que trabajar mucho no me gusta.
+Soy curioso y me gusta el cine, me dan mucha bronca las injunsticias
+Me gustan las fiestas electronicas, creo en el *Sol*
+
+
+
+= Perfil Profesional=
+
+
+  * Analista de Sistemas *programador* _docente_
+  * Musica Electrónica
+  * 
+
+
+
+compañeros  HectorCalvo , LukaGonzalez, YvanaSantillo

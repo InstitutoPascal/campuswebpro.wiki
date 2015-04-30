@@ -1,0 +1,45 @@
+#summary Gestión Docentes  y Pedagogía
+= Introducción =
+Este modulo se encargará de controlar la asistencia de los alumnos, gestionar las notas y facilitar el seguimiento del  avance de los alumnos.
+
+= Alcance =
+
+Permitir que solo los docentes tengan acceso a consultar y modificar la información pedagógica
+
+= Objetivos =
+
+Los profesores podrán:
+  * Consultar los horarios de clase por profesor
+  * Llevar un control de las asistencias de los alumnos
+  * Cargar nota de cada alumno, por cuatrimestre, final y recuperatorios 
+
+# requerimientos:
+
+ # ASISTENCIA
+ # diagramar maqueta asistencia alumnos (issue 87)
+ # leer datos de bb.dd (issue 89)
+ # grabar asistencia (issue 90)
+ # verifcar estado alumno (issue 93)
+ # consulta de faltas acumuladas (issue 94)
+
+ # REGULARIDADES
+ # diagramar maqueta materias regulares alumnos (issue 96)
+ # leer los datos de bb.dd (issue 104)
+ # grabar nota 1er parcial 2do parcial (issue 108)
+ # Consultar condicion de alumno para la regularidad (issue 110)
+
+ # EXAMENES PARCIALES
+ # diagramar maqueta examenes parciales (issue 114)
+ # leer los datos de la bb.dd (issue 117)
+ # cargar la condicion libre/regular (issue 120)
+ # calcular condicion de regularidad (issue 123)
+ # listar los alumnos que cumplan esa condicion (issue 124)
+
+ # ACTA VOLANTE
+ # diagramar maqueta de acta volante (issue 127)
+ # leer los datos de bb.dd (issue 131)
+ # listar alumnos aprobados (issue 133)
+ # listar alumnos desaprobados (issue 134)
+
+
+Team: Romina Llanos, Moreyra Diego
