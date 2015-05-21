@@ -16,7 +16,7 @@
 **En la terminal de Linux colocamos:**
 
 _"gedit .hgrc" nos manda a un editor_
-```python
+```
 [ui]
 username= nombre y apellido <email>
 
