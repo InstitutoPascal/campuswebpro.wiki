@@ -33,17 +33,15 @@ git.password=(colocar acá el código generado)
 ```
 ##Como generar el git.password
 
-*Entrar en nuestro perfil de github a settings
+* Entrar en nuestro perfil de github a settings
 
-*En la barra izquierda de nuestro perfil ingresamos a Personal access tokens
+* En la barra izquierda de nuestro perfil ingresamos a Personal access tokens
 
-*Click en generate new token
+* Click en generate new token
 
 **Luego:**
 
-*Tildamos todas las opciones colocamos un nombre en token description y le damos click a generate token. Nos genera un código que es el que tenemos que usar en el archivo generado previamente con gedit.
-
-
+* Tildamos todas las opciones colocamos un nombre en token description y le damos click a generate token. Nos genera un código que es el que tenemos que usar en el archivo generado previamente con gedit.
 
 paso 3
 
