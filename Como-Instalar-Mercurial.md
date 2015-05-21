@@ -17,7 +17,8 @@
 
 _"gedit .hgrc" nos manda a un editor_
 
-`[ui]
+`
+[ui]
 username= nombre y apellido <email>
 
 [extensions]
@@ -28,7 +29,8 @@ hg git=/usr/local/lib/python2.7/dist-packages/hggit
 
 git.prefix=*
 gitusername=reingart
-git.password=(colocar aca el codigo que nos da al entrar en los siguientes pasos: perfil de github, settings, personal access token, generate new token.)`
+git.password=(colocar aca el codigo que nos da al entrar en los siguientes pasos: perfil de github, settings, personal access token, generate new token.)
+`
 
 paso 3
 
