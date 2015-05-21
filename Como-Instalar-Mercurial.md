@@ -5,11 +5,12 @@
 
 ## En la terminal de nuestro Linux escribimos las siguientes lineas de comando
 
-`sudo apt-get install mercurial`
-
-`sudo python-pip y python-dev`
-
-`sudo pip install hg-git`
+```
+sudo apt-get install mercurial`
+sudo apt-get python-pip 
+sudo apt-get python-dev
+sudo pip install hg-git
+```
 
 ## Generamos el archivo de configuración con gedit
 
