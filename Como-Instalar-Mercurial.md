@@ -16,7 +16,7 @@
 **En la terminal de Linux colocamos:**
 
 _"gedit .hgrc" nos manda a un editor_
-
+```python
 [ui]
 username= nombre y apellido <email>
 
@@ -28,7 +28,7 @@ hg git=/usr/local/lib/python2.7/dist-packages/hggit
 
 git.prefix=*
 gitusername= nuestro usuario de github
-git.password=(colocar acá el código generado)
+git.password=(colocar acá el código generado)```
 
 ##Como generar el git.password
 
