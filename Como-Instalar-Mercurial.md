@@ -17,7 +17,8 @@
 
 _"gedit .hgrc" nos manda a un editor_
 
-`[ui]
+`
+[ui]
 username= nombre y apellido <email>
 
 [extensions]
