@@ -48,4 +48,4 @@ git.password=(colocar acá el código generado)
 
 `hgclone git+https://github.com/institutopascal/sandbox.git`
 
-A modo de ejemplo aquí descargamos /institutopascal/sandbox.git esto ultimo debería ser remplazado por el repositorio que deseamos bajar
+_A modo de ejemplo aquí descargamos /institutopascal/sandbox.git esto ultimo debería ser remplazado por el repositorio que deseamos bajar_
