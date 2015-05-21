@@ -5,11 +5,11 @@
 
 ## En la terminal de nuestro Linux escribimos las siguientes lineas de comando
 
-**sudo apt-get install mercurial**
+`sudo apt-get install mercurial`
 
-**sudo python-pip y python-dev**
+`sudo python-pip y python-dev`
 
-**sudo pip install hg-git**
+`sudo pip install hg-git`
 
 ## Generamos el archivo de configuración con gedit
 
@@ -17,7 +17,6 @@
 
 _"gedit .hgrc" nos manda a un editor_
 
-`
 [ui]
 username= nombre y apellido <email>
 
@@ -29,7 +28,7 @@ hg git=/usr/local/lib/python2.7/dist-packages/hggit
 
 git.prefix=*
 gitusername= nuestro usuario de github
-git.password=(colocar acá el código generado)`
+git.password=(colocar acá el código generado)
 
 ##Como generar el git.password
 
