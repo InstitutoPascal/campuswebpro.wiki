@@ -44,7 +44,8 @@ git.password=(colocar acá el código generado)
 
 ##Bajar el repositorio a nuestra PC
 
-**En la terminal de linux colocamos el siguiente comando
+**En la terminal de linux colocamos el siguiente comando**
 
 `hgclone git+https://github.com/institutopascal/sandbox.git`
 
+A modo de ejemplo aquí descargamos /institutopascal/sandbox.git esto ultimo debería ser remplazado por el repositorio que deseamos bajar
