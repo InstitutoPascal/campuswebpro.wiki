@@ -43,7 +43,8 @@ git.password=(colocar acá el código generado)
 
 * Tildamos todas las opciones colocamos un nombre en token description y le damos click a generate token. Nos genera un código que es el que tenemos que usar en el archivo generado previamente con gedit.
 
-paso 3
+##Bajar el repositorio a nuestra PC
 
-hgclone git+https://github.com/institutopascal/sandbox.git
+**En la terminal de linux colocamos el siguiente comando
+```hgclone git+https://github.com/institutopascal/sandbox.git```
 
