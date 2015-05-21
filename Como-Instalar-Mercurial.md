@@ -11,7 +11,7 @@
 
 **sudo pip install hg-git**
 
-## Generamos el archivo de configuracion con gedit
+## Generamos el archivo de configuración con gedit
 
 **En la terminal de Linux colocamos:**
 
@@ -28,9 +28,22 @@ hg git=/usr/local/lib/python2.7/dist-packages/hggit
 [auth]
 
 git.prefix=*
-gitusername=reingart
-git.password=(colocar aca el codigo que nos da al entrar en los siguientes pasos: perfil de github, settings, personal access token, generate new token.)
+gitusername= nuestro usuario de github
+git.password=(colocar acá el código generado)
 ```
+##Como generar el git.password
+
+*Entrar en nuestro perfil de github a settings
+
+*En la barra izquierda de nuestro perfil ingresamos a Personal access tokens
+
+*Click en generate new token
+
+**Luego:**
+
+*Tildamos todas las opciones colocamos un nombre en token description y le damos click a generate token. Nos genera un código que es el que tenemos que usar en el archivo generado previamente con gedit.
+
+
 
 paso 3
 
